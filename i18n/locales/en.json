@@ -6,31 +6,25 @@
   "nav.projects": "Projects",
   "nav.arts": "Arts",
   "nav.contact": "Contact",
-
   "nav.logo": "SGB",
   "nav.ariaLabel": "Main navigation",
   "nav.toggleMenu": "Toggle navigation menu",
   "nav.github.ariaLabel": "GitHub",
   "nav.codeberg.ariaLabel": "Codeberg",
   "nav.linkedin.ariaLabel": "LinkedIn",
-
   "footer.copyright": "© 2026 Shawn Gordon Becker",
-
   "home.hero.image.alt": "Shawn Becker",
   "home.hero.eyebrow": "Shawn Becker · Software Engineer · Berlin",
   "home.hero.title": "I build software that holds up.",
   "home.hero.subtitle": "TypeScript, Node.js and Go – with a lean toward the backend.",
   "home.hero.cta": "More about me",
-
   "about.title": "About me",
   "about.greeting.p1": "I'm a software engineer in Berlin. I work across the TypeScript stack and I'm most at home on the backend: APIs, data models and the logic between them. Before code I trained as a sound engineer, co-ran a club and worked on film sets.",
-
   "about.path.label": "My Journey",
   "about.path.p1": "Sound engineering, a Berlin club, film sets, product roles, then code. The long version, with all the turns, is on the",
   "about.path.link": "Experience page →",
   "about.current.label": "Currently",
   "about.current.p1": "Six-month **AWS Cloud & DevOps programme** with TechPionier (AWS re/Start): Linux, networking, Python, Terraform, Docker, CI/CD, AWS architecture. Preparing for **AWS Cloud Practitioner**, then **Solutions Architect Associate**. Runs until Q1 2027.",
-
   "about.quote": "I want to build, not just coordinate.",
   "about.image.alt": "Self-reflection in mirror",
   "about.image.caption": "Italy, 2025",
@@ -43,11 +37,9 @@
   "about.drivesMe.item3.text": "I learn best by making things. Curiosity keeps me going.",
   "about.drivesMe.item4.title": "Care & Craft",
   "about.drivesMe.item4.text": "In the workshop, a wrong cut costs a board. I bring the same habit of checking before committing to code.",
-
   "about.outsideScreen.title": "Beyond the Screen",
   "about.outsideScreen.p1": "Outside of work I make music, ride long distances by bike and spend a lot of time in the workshop. Photography came recently, slowly and intuitively.",
   "about.outsideScreen.artsLink": "Photography and music →",
-
   "about.lookingFor.title": "What I'm Looking For",
   "about.lookingFor.environment.title": "Ideal Environment",
   "about.lookingFor.thrive.title": "I Thrive On",
@@ -59,48 +51,23 @@
   "about.lookingFor.item4": "Products people actually use",
   "about.lookingFor.p2": "Ideal team size: 10–50 people. Ideal role: backend or platform-focused software engineer, with room to think about the product.",
   "about.lookingFor.availability": "Available now – the AWS programme runs alongside.",
-
   "about.connect.p1": "If any of this sounds like a fit, or you'd like to talk, I'd be glad to hear from you.",
   "about.connect.ctaText": "Reach Out via Contact Page",
-
   "arts.title": "Arts",
   "arts.intro.p1": "Outside of code, I follow light, sound, and motion. Photography came recently, slowly and intuitively. Music has always been there: bass, ambient compositions, sonic journalling. These are explorations without agenda: presence, practice, curiosity.",
   "arts.gallery.imageAlt": "Photograph by Shawn Becker",
-
   "projects.title": "Projects",
-  "projects.intro.p1": "A selection of what I've built. This portfolio is the current focus, built from scratch in Go to learn the language properly. Below that, client work and collaborations from recent years, plus some earlier experiments that shaped how I think about software.",
-  "projects.explorations.lead": "Side projects that shaped how I think about building software.",
-  "projects.technicalWork.lead": "Selected projects across different stacks and contexts.",
-
-  "projects.section01.title": "Current Projects",
+  "projects.intro.p1": "Start with U/skillity, the product I'm building now. Below it are hiring challenges: take-home tasks from application processes, each with a brief and a deadline. They are the closest look at how I'd work on your team. After that: more code, websites for clients, and where it all started.",
   "projects.section02.title": "Client & Collaboration",
   "projects.section02.otherWork": "Other Work",
-  "projects.section03.title": "Technical Work",
-  "projects.section04.title": "Background",
-
-  "projects.labels.currentProject": "Current Project",
-  "projects.labels.photographyPortfolio": "Photography Portfolio",
-  "projects.labels.wordpressPortfolio": "WordPress",
-  "projects.labels.artistPortfolio": "WordPress",
-  "projects.labels.firstWebsite": "First Website · 2006",
-  "projects.labels.festivalWebsite": "Festival Website",
-  "projects.labels.reactSpa": "React SPA",
-  "projects.labels.educationalPlatform": "Educational Platform",
   "projects.labels.sideProject": "Side Project – Revival",
-
   "projects.links.viewOnGithub": "View on GitHub",
   "projects.links.viewOnCodeberg": "View on Codeberg",
   "projects.links.viewArchived": "View archived version",
   "projects.links.visitSite": "Visit Site",
-
   "projects.cta.orGetInTouch": "or",
   "projects.cta.contactLinkText": "get in touch",
-
-  "projects.currentProject.title": "This Website",
   "projects.currentProject.description": "Learning Go by building. Server-rendered, minimal dependencies, full control.",
-  "projects.currentProject.imageAlt": "Portfolio website preview",
-  "projects.currentProject.stack.value": "Go · Templ · HTMX",
-
   "projects.websitesBuilt.jessebecker.name": "jessebecker.com",
   "projects.websitesBuilt.jessebecker.description": "Minimal artist portfolio in plain HTML, CSS, and JavaScript. Fast, clear, easy to maintain.",
   "projects.websitesBuilt.jessebecker.imageAlt": "Jesse Becker Photography portfolio preview",
@@ -109,48 +76,28 @@
   "projects.websitesBuilt.berndwolf.name": "berndwolf.net (freelance support)",
   "projects.websitesBuilt.berndwolf.imageAlt": "berndwolf.net home page with a grid of paintings",
   "projects.websitesBuilt.berndwolf.description": "WordPress customisation for an artist portfolio. Extended functionality while keeping the existing theme intact.",
-  "projects.websitesBuilt.vegetarischDeluxe.name": "Vegetarisch Deluxe",
+  "projects.websitesBuilt.vegetarischDeluxe.name": "2006 · Vegetarisch Deluxe",
   "projects.websitesBuilt.vegetarischDeluxe.imageAlt": "Vegetarisch Deluxe band website: sliced graphic navigation above a live photo of the band",
   "projects.websitesBuilt.vegetarischDeluxe.description": "My first website, years before I worked in tech: the site for my band, designed and built in Dreamweaver, from the sliced graphics to the rollover navigation.",
   "projects.websitesBuilt.evolveFestivalWebsite.name": "evolve festival",
   "projects.websitesBuilt.evolveFestivalWebsite.imageAlt": "evolve festival home page on Wix, May 2025",
   "projects.websitesBuilt.evolveFestivalWebsite.description": "Layout and UI for the festival's website on Wix.",
-  "projects.websitesBuilt.oldPortfolio.name": "Old portfolio website (2022)",
-  "projects.websitesBuilt.oldPortfolio.description": "React SPA with Tailwind. My first proper web presence.",
-
   "projects.websitesBuilt.evolveFestivalWebsite.note": "Archived capture of my last version (May 2025). The site now at evolve-festival.com is a later rebuild I didn't work on.",
-
-  "projects.tadaa.label": "Bootcamp Capstone",
+  "projects.tadaa.label": "Bootcamp Capstone · Team",
   "projects.tadaa.name": "Tadaa",
   "projects.tadaa.description": "Interactive Secret Santa app: wish lists, flexible exclusion rules, and anonymous chat. Built as capstone project for Neue Fische (2025 – 26). My role: product management and development.",
   "projects.tadaa.stack": "TypeScript · Handlebars · CSS",
-
-  "projects.booksApp.label": "Full-Stack TypeScript",
-  "projects.booksApp.name": "Books API + Frontend",
-  "projects.booksApp.description": "NestJS REST API paired with a React frontend – two repos, one application. Full-stack TypeScript with Docker, built during Neue Fische advanced web development training.",
-  "projects.booksApp.stack": "TypeScript · NestJS · React · Docker",
-
   "projects.taskTemplate.label": "Open Source Template",
   "projects.taskTemplate.name": "App Template",
   "projects.taskTemplate.description": "Fork-ready full-stack TypeScript monorepo. Express 5 backend, React 19 frontend with React Router 7, Vite, Docker Compose. Built to eliminate setup overhead when starting new projects.",
   "projects.taskTemplate.stack": "TypeScript · Express 5 · React 19 · Docker",
-  "projects.websitesBuilt.uskillity.name": "U/skillity (prototype)",
-  "projects.websitesBuilt.uskillity.description": "Educational platform concept – co-founder and lead developer on the MVP, handling user management and content publishing.",
-  "projects.websitesBuilt.uskillity.linkInstagramText": "Uskillity on Instagram",
-
   "projects.uskillity.title": "U/skillity",
   "projects.uskillity.imageAlt": "U/skillity platform – landing page showing workshop categories",
   "projects.uskillity.description": "Reviving a platform I originally co-founded in 2017: a peer-to-peer marketplace for workshops led by passionate people. Now rebuilding it solo from scratch with a modern stack. Workshops led by people who care deeply about something, for people who want to learn. Small groups, in person, in your city.",
   "projects.uskillity.stack.value": "Bun · NestJS · Next.js · React Router v7 · PostgreSQL · Docker",
-
-  "projects.cultural.kultschaette.name": "Kultstätte Keller (2011 – 2016)",
-  "projects.cultural.kultschaette.p1": "Co-founded Kultstätte Keller, a vibrant hybrid cultural space in Berlin, housing a yoga studio, recording facilities, a club, and a workshop venue.",
-  "projects.cultural.evolveFestivalSupport.name": "Evolve Festival (2024)",
-  "projects.cultural.evolveFestivalSupport.p1": "Organisational support and website consulting.",
-
+  "projects.cultural.kultschaette.name": "2011–2016 · Kultstätte Keller",
   "projects.film.description": "Film production crew member in various short and feature-length projects, mostly in lighting and camera departments.",
   "projects.film.linkCrewUnitedText": "Shawn Gordon Becker on Crew United",
-
   "experience.chapter1.title": "Sound, Space, and Systems",
   "experience.chapter1.subtitle": "2006 – 2016",
   "experience.chapter1.roles.1": "2006 · Audio engineering training · SAE Institute Berlin",
@@ -166,7 +113,6 @@
   "experience.chapter1.p6": "This insight became **U/skillity**, a platform I co-founded: a peer-to-peer marketplace for microskills. Airbnb, but for knowledge. The problem was I had no real understanding of business or technology beyond what I'd picked up intuitively.",
   "experience.chapter1.p7": "In 2016, I completed an **IHK certification in Business Administration** and discovered I enjoyed structured learning. With years of practical experience behind me, formal education felt different than it had at school. I wanted more.",
   "experience.chapter1.p8": "That's when I found the HEAR programme at the National University of Ireland Maynooth, a route designed for mature students entering higher education later in life. I took the entry exams, got accepted, and moved to Ireland.",
-
   "experience.chapter2.title": "The Formalisation Years",
   "experience.chapter2.subtitle": "2016 – 2022",
   "experience.chapter2.roles.1": "2017 – 2018 · Marketing & Computer Science · NUI Maynooth",
@@ -184,7 +130,6 @@
   "experience.chapter2.p5": "When COVID hit in 2020, YPTOKEY faced financial pressure and I lost the role. I realised I missed programming more than product management. In early 2021, I took a Technical Project Manager role at **Data4Life**. The team was kind, but the work felt misaligned: startup culture inside a corporate structure, with people who didn't want that. It clarified something: **I wanted to build, not coordinate**.",
   "experience.chapter2.p6": "By mid-2021, I'd moved to **Freiheit.software** as a Frontend Developer. Remote work, travelling while coding, real enterprise applications with **React, Node.js, and TypeScript**. Then the team needed full-stack support. I got pulled into backend work and discovered I enjoyed it even more. Designing systems end-to-end, thinking about architecture, data flow, how pieces fit together.",
   "experience.chapter2.p7": "When Freiheit lost a client in late 2022 and had to let me go, I used one of their former customer contacts to start freelancing. After years of employment, I thought independence might be what I needed.",
-
   "experience.chapter3.title": "Seeking Depth",
   "experience.chapter3.subtitle": "2023 – Present",
   "experience.chapter3.roles.1": "2023 – today · Freelance web developer · Berlin",
@@ -204,10 +149,8 @@
   "experience.chapter3.lessons.4": "**U/skillity:** I care about how people learn.",
   "experience.chapter3.lessons.5": "**YPTOKEY:** translating between business and engineering.",
   "experience.chapter3.lessons.6": "**Freiheit.software:** I love backend and systems work.",
-
   "experience.cta.viewProjects": "Explore Project Portfolio →",
   "experience.cta.or": "or",
-
   "contact.title": "Contact",
   "contact.intro.p1": "If something here resonated, reach out. Based in Berlin, open to permanent positions and select collaborations.",
   "contact.form.firstname.label": "First Name:",
@@ -236,30 +179,22 @@
   "contact.error.rateLimit": "Too many messages in a short time. Please try again in a few minutes.",
   "contact.alternative.email": "Or email directly:",
   "contact.alternative.linkedin": "Connect on",
-
   "notfound.pageTitle": "Page not found – Shawn Becker",
   "notfound.heading": "Page not found",
   "notfound.message": "This page doesn't exist. You may have followed a broken link.",
   "notfound.cta": "Back to home",
-
   "home.pageTitle": "Shawn Becker – Software Engineer in Berlin (TypeScript, Go)",
   "home.pageMetaDescription": "Software engineer in Berlin with a lean toward the backend: TypeScript, NestJS, Node.js, PostgreSQL, Docker. Also builds with Go; currently training on AWS.",
-
   "about.pageTitle": "About Shawn Becker – Software Engineer in Berlin",
   "about.pageMetaDescription": "Software engineer in Berlin with a lean toward the backend, working in TypeScript and Go. A background in sound engineering and live events.",
-
   "experience.pageTitle": "Shawn Becker – From Sound Engineering to Software",
   "experience.pageMetaDescription": "From audio engineering and co-running a Berlin club to product roles and software development with React, TypeScript, Node.js and Go.",
-
   "projects.pageTitle": "Shawn Becker – Web Projects & Creative Work",
-  "projects.pageMetaDescription": "Portfolio of web development projects: Go SSR, React SPAs, WordPress sites. Cultural projects & collaborations in Berlin.",
-
+  "projects.pageMetaDescription": "Projects by Shawn Becker: the U/skillity rebuild, take-home hiring challenges in NestJS, React and FastAPI, client websites, and a first website from 2006.",
   "arts.pageTitle": "Shawn Becker – Photography & Creative Arts",
   "arts.pageMetaDescription": "Creative explorations beyond code: photography, sound design, visual experiments. A developer's artistic practice in Berlin.",
-
   "contact.pageTitle": "Contact Shawn Becker – Software Engineer in Berlin",
   "contact.pageMetaDescription": "Based in Berlin, open to permanent positions and selected collaborations. TypeScript, Node.js, Go. If something resonated, get in touch.",
-
   "footer.imprint": "Legal notice",
   "footer.privacy": "Privacy",
   "footer.cookieSettings": "Cookie settings",
@@ -275,5 +210,40 @@
   "legal.privacy.metaDesc": "Privacy policy for shawnbecker.de: what data is processed, by which services, on what legal basis, and your rights under the GDPR.",
   "footer.support": "Support me",
   "arts.support.text": "I follow what I care about – sound, code, wood, whatever comes next – and that path isn't always the financially sensible one. If you like what you see and want to help me keep going, you can support me here. Thank you.",
-  "arts.support.link": "Support me on Ko-fi →"
+  "arts.support.link": "Support me on Ko-fi →",
+  "projects.challenges.title": "Hiring Challenges",
+  "projects.challenges.lead": "Take-home tasks from application processes. Each starts from someone else's brief and runs against a deadline, so they show how I scope, structure and test under real constraints.",
+  "projects.galleryIngest.label": "Take-home · 2026",
+  "projects.galleryIngest.name": "Product Gallery Ingest",
+  "projects.galleryIngest.description": "Merchants submit image offers for a product. The service validates and ranks the images, keeps the best ones, and emits an event only when the gallery changes meaningfully. A demo page shows the gallery updating live.",
+  "projects.galleryIngest.stack": "NestJS 11 · TypeORM · React Router 7 SSR · Jest · Vitest · Docker",
+  "projects.zendeskCc.label": "Take-home · 2026",
+  "projects.zendeskCc.name": "Zendesk CC Cleanup",
+  "projects.zendeskCc.description": "Lists the support tickets a user is CC'd on and lets them remove themselves. Small scope, production concerns: rate limits per IP and globally, a two-minute cache cleared on every change, security headers, structured logs and validated config.",
+  "projects.zendeskCc.stack": "Express 5 · React Router 7 · Zod · Pino · Vitest · Docker",
+  "projects.leadCrm.label": "Take-home · 2025",
+  "projects.leadCrm.name": "Lead Mini-CRM",
+  "projects.leadCrm.description": "Lead management with search, filters, validation and inline status changes. One command starts the database, runs the migrations and seeds data. The README says what I cut for time and why.",
+  "projects.leadCrm.stack": "FastAPI · async SQLAlchemy · Alembic · PostgreSQL · React · TanStack Query · Docker",
+  "projects.moreCode.title": "More Code",
+  "projects.fullstackOrders.label": "Practice Project · 2025",
+  "projects.fullstackOrders.name": "Fullstack Orders",
+  "projects.fullstackOrders.description": "A small shop with products, orders and customers. JWT auth, customers can only manage their own orders, and the backend tests run against a real PostgreSQL in a container. CI runs them on every pull request.",
+  "projects.fullstackOrders.stack": "NestJS · Next.js · PostgreSQL · JWT · Testcontainers · GitHub Actions",
+  "projects.currentProject.label": "This Website",
+  "projects.currentProject.name": "go-folio",
+  "projects.currentProject.stack": "Go · Templ · HTMX",
+  "projects.websitesBuilt.jessebecker.label": "Photography Portfolio",
+  "projects.websitesBuilt.arinashanzev.label": "WordPress",
+  "projects.websitesBuilt.arinashanzev.imageAlt": "arinashanzev.com home page",
+  "projects.websitesBuilt.berndwolf.label": "WordPress",
+  "projects.websitesBuilt.evolveFestivalWebsite.label": "Festival Website",
+  "projects.beginnings.title": "Where It Started",
+  "projects.websitesBuilt.vegetarischDeluxe.caption": "vegetarisch-deluxe.de, 2007, from the Internet Archive",
+  "projects.cultural.kultschaette.description": "Co-founded a hybrid cultural space in Berlin with a yoga studio, recording facilities, a club and a workshop venue.",
+  "projects.phase10.name": "2017 · Phase 10",
+  "projects.phase10.description": "My first real program: a Java command-line score keeper for the card game Phase 10.",
+  "projects.uskillityFirst.name": "2017–2018 · U/skillity, first version",
+  "projects.uskillityFirst.description": "Co-founded the platform and worked on its React frontend alongside the development team.",
+  "projects.film.name": "Film"
 }

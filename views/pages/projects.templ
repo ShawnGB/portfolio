@@ -23,21 +23,63 @@ templ Projects(pCtx i18n.PageContext) {
 				</div>
 			</div>
 		</div>
-		<div class="grid-section">
-			<div class="featured-hero">
-				<img src="/static/images/projects/go-folio-preview.webp" alt={ pCtx.T("projects.currentProject.imageAlt") } class="screenshot"/>
-				<div class="featured-overlay">
-					<p class="label-mono">{ pCtx.T("projects.labels.currentProject") }</p>
-					<h2>{ pCtx.T("projects.currentProject.title") }</h2>
+		<div class="grid-section project-group">
+			<h2>{ pCtx.T("projects.challenges.title") }</h2>
+			<p class="lead">{ pCtx.T("projects.challenges.lead") }</p>
+			<div class="grid-row project-cards">
+				<div class="grid-col-4">
+					<p class="label-mono">{ pCtx.T("projects.galleryIngest.label") }</p>
+					<h3>{ pCtx.T("projects.galleryIngest.name") }</h3>
+					<p>{ pCtx.T("projects.galleryIngest.description") }</p>
+					<span class="stack">{ pCtx.T("projects.galleryIngest.stack") }</span>
+					<a href="https://github.com/ShawnGB/idealo-task" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnGithub") }</a>
+				</div>
+				<div class="grid-col-4">
+					<p class="label-mono">{ pCtx.T("projects.zendeskCc.label") }</p>
+					<h3>{ pCtx.T("projects.zendeskCc.name") }</h3>
+					<p>{ pCtx.T("projects.zendeskCc.description") }</p>
+					<span class="stack">{ pCtx.T("projects.zendeskCc.stack") }</span>
+					<a href="https://github.com/ShawnGB/knots-task" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnGithub") }</a>
+				</div>
+				<div class="grid-col-4">
+					<p class="label-mono">{ pCtx.T("projects.leadCrm.label") }</p>
+					<h3>{ pCtx.T("projects.leadCrm.name") }</h3>
+					<p>{ pCtx.T("projects.leadCrm.description") }</p>
+					<span class="stack">{ pCtx.T("projects.leadCrm.stack") }</span>
+					<a href="https://github.com/ShawnGB/everlast-task" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnGithub") }</a>
 				</div>
 			</div>
-			<div class="featured-details">
-				<p>{ pCtx.T("projects.currentProject.description") }</p>
-				<div class="featured-meta">
-					<span class="stack">{ pCtx.T("projects.currentProject.stack.value") }</span>
-					<a href="https://codeberg.org/ShawnGB/go-folio" class="cta-link" target="_blank" rel="noopener noreferrer">
-						{ pCtx.T("projects.links.viewOnCodeberg") }
-					</a>
+		</div>
+		<div class="grid-section project-group">
+			<h2>{ pCtx.T("projects.moreCode.title") }</h2>
+			<div class="grid-row project-cards">
+				<div class="grid-col-6">
+					<p class="label-mono">{ pCtx.T("projects.tadaa.label") }</p>
+					<h3>{ pCtx.T("projects.tadaa.name") }</h3>
+					<p>{ pCtx.T("projects.tadaa.description") }</p>
+					<span class="stack">{ pCtx.T("projects.tadaa.stack") }</span>
+					<a href="https://github.com/dmitrijLo/Tadaa" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnGithub") }</a>
+				</div>
+				<div class="grid-col-6">
+					<p class="label-mono">{ pCtx.T("projects.fullstackOrders.label") }</p>
+					<h3>{ pCtx.T("projects.fullstackOrders.name") }</h3>
+					<p>{ pCtx.T("projects.fullstackOrders.description") }</p>
+					<span class="stack">{ pCtx.T("projects.fullstackOrders.stack") }</span>
+					<a href="https://github.com/ShawnGB/and-fullstackOrders" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnGithub") }</a>
+				</div>
+				<div class="grid-col-6">
+					<p class="label-mono">{ pCtx.T("projects.taskTemplate.label") }</p>
+					<h3>{ pCtx.T("projects.taskTemplate.name") }</h3>
+					<p>{ pCtx.T("projects.taskTemplate.description") }</p>
+					<span class="stack">{ pCtx.T("projects.taskTemplate.stack") }</span>
+					<a href="https://codeberg.org/ShawnGB/task-template" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnCodeberg") }</a>
+				</div>
+				<div class="grid-col-6">
+					<p class="label-mono">{ pCtx.T("projects.currentProject.label") }</p>
+					<h3>{ pCtx.T("projects.currentProject.name") }</h3>
+					<p>{ pCtx.T("projects.currentProject.description") }</p>
+					<span class="stack">{ pCtx.T("projects.currentProject.stack") }</span>
+					<a href="https://codeberg.org/ShawnGB/go-folio" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnCodeberg") }</a>
 				</div>
 			</div>
 		</div>
@@ -45,7 +87,7 @@ templ Projects(pCtx i18n.PageContext) {
 			<div class="grid-row">
 				<div class="grid-col-7">
 					<h2>{ pCtx.T("projects.section02.title") }</h2>
-					<p class="label-mono">{ pCtx.T("projects.labels.photographyPortfolio") }</p>
+					<p class="label-mono">{ pCtx.T("projects.websitesBuilt.jessebecker.label") }</p>
 					<h3>{ pCtx.T("projects.websitesBuilt.jessebecker.name") }</h3>
 					<p>{ pCtx.T("projects.websitesBuilt.jessebecker.description") }</p>
 					<a href="http://www.jessebecker.com/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.visitSite") }</a>
@@ -56,71 +98,65 @@ templ Projects(pCtx i18n.PageContext) {
 			</div>
 			<h3>{ pCtx.T("projects.section02.otherWork") }</h3>
 			<div class="grid-row other-work-grid">
-				<div class="grid-col-6">
-					<img src="/static/images/projects/arina-shanzev-preview.webp" alt={ pCtx.T("projects.websitesBuilt.arinashanzev.name") } class="screenshot"/>
-					<p class="label-mono">{ pCtx.T("projects.labels.wordpressPortfolio") }</p>
+				<div class="grid-col-4">
+					<img src="/static/images/projects/arina-shanzev-preview.webp" alt={ pCtx.T("projects.websitesBuilt.arinashanzev.imageAlt") } class="screenshot"/>
+					<p class="label-mono">{ pCtx.T("projects.websitesBuilt.arinashanzev.label") }</p>
 					<h4>{ pCtx.T("projects.websitesBuilt.arinashanzev.name") }</h4>
 					<p>{ pCtx.T("projects.websitesBuilt.arinashanzev.description") }</p>
 					<a href="https://arinashanzev.com/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.visitSite") }</a>
 				</div>
-				<div class="grid-col-6">
+				<div class="grid-col-4">
 					<img src="/static/images/projects/berndwolf-net-preview.webp" alt={ pCtx.T("projects.websitesBuilt.berndwolf.imageAlt") } class="screenshot"/>
-					<p class="label-mono">{ pCtx.T("projects.labels.artistPortfolio") }</p>
+					<p class="label-mono">{ pCtx.T("projects.websitesBuilt.berndwolf.label") }</p>
 					<h4>{ pCtx.T("projects.websitesBuilt.berndwolf.name") }</h4>
 					<p>{ pCtx.T("projects.websitesBuilt.berndwolf.description") }</p>
 					<a href="https://berndwolf.net/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.visitSite") }</a>
 				</div>
-				<div class="grid-col-6">
+				<div class="grid-col-4">
 					<img src="/static/images/projects/evolve-festival-wix-preview.webp" alt={ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.imageAlt") } class="screenshot"/>
-					<p class="label-mono">{ pCtx.T("projects.labels.festivalWebsite") }</p>
+					<p class="label-mono">{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.label") }</p>
 					<h4>{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.name") }</h4>
 					<p>{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.description") }</p>
 					<p><small>{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.note") }</small></p>
 					<a href="https://web.archive.org/web/20250514015120/https://www.evolve-festival.com/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewArchived") }</a>
 				</div>
-				<div class="grid-col-6">
+			</div>
+		</div>
+		<div class="grid-section project-group">
+			<h2>{ pCtx.T("projects.beginnings.title") }</h2>
+			<div class="grid-row">
+				<div class="grid-col-5">
 					<img src="/static/images/projects/vegetarisch-deluxe-preview.webp" alt={ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.imageAlt") } class="screenshot"/>
-					<p class="label-mono">{ pCtx.T("projects.labels.firstWebsite") }</p>
-					<h4>{ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.name") }</h4>
-					<p>{ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.description") }</p>
-					<a href="https://web.archive.org/web/2007/http://www.vegetarisch-deluxe.de/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewArchived") }</a>
+					<span class="image-caption">{ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.caption") }</span>
 				</div>
-			</div>
-		</div>
-		<div class="grid-section projects-explorations">
-			<h2>{ pCtx.T("projects.section03.title") }</h2>
-			<p class="lead">{ pCtx.T("projects.technicalWork.lead") }</p>
-			<div class="grid-row explorations-grid">
-				<div class="grid-col-4">
-					<p class="label-mono">{ pCtx.T("projects.tadaa.label") }</p>
-					<h4>{ pCtx.T("projects.tadaa.name") }</h4>
-					<p>{ pCtx.T("projects.tadaa.description") }</p>
-					<span class="stack">{ pCtx.T("projects.tadaa.stack") }</span>
-					<a href="https://github.com/dmitrijLo/Tadaa" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnGithub") }</a>
+				<div class="grid-col-7">
+					<ul class="values-list">
+						<li>
+							<h3>{ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.name") }</h3>
+							<p>{ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.description") }</p>
+							<a href="https://web.archive.org/web/2007/http://www.vegetarisch-deluxe.de/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewArchived") }</a>
+						</li>
+						<li>
+							<h3>{ pCtx.T("projects.cultural.kultschaette.name") }</h3>
+							<p>{ pCtx.T("projects.cultural.kultschaette.description") }</p>
+						</li>
+						<li>
+							<h3>{ pCtx.T("projects.phase10.name") }</h3>
+							<p>{ pCtx.T("projects.phase10.description") }</p>
+							<a href="https://codeberg.org/ShawnGB/phase-10" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnCodeberg") }</a>
+						</li>
+						<li>
+							<h3>{ pCtx.T("projects.uskillityFirst.name") }</h3>
+							<p>{ pCtx.T("projects.uskillityFirst.description") }</p>
+							<a href="https://github.com/ShawnGB/uskillity-frontend" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnGithub") }</a>
+						</li>
+						<li>
+							<h3>{ pCtx.T("projects.film.name") }</h3>
+							<p>{ pCtx.T("projects.film.description") }</p>
+							<a href="https://www.crew-united.com/de/Shawn-Gordon-Becker_283693.html" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.film.linkCrewUnitedText") }</a>
+						</li>
+					</ul>
 				</div>
-				<div class="grid-col-4">
-					<p class="label-mono">{ pCtx.T("projects.booksApp.label") }</p>
-					<h4>{ pCtx.T("projects.booksApp.name") }</h4>
-					<p>{ pCtx.T("projects.booksApp.description") }</p>
-					<span class="stack">{ pCtx.T("projects.booksApp.stack") }</span>
-					<a href="https://github.com/ShawnGB/awd-booksApi" class="cta-link" target="_blank" rel="noopener noreferrer">API { pCtx.T("projects.links.viewOnGithub") }</a>
-					<a href="https://github.com/ShawnGB/awd-booksFrontend" class="cta-link" target="_blank" rel="noopener noreferrer">Frontend { pCtx.T("projects.links.viewOnGithub") }</a>
-				</div>
-				<div class="grid-col-4">
-					<p class="label-mono">{ pCtx.T("projects.taskTemplate.label") }</p>
-					<h4>{ pCtx.T("projects.taskTemplate.name") }</h4>
-					<p>{ pCtx.T("projects.taskTemplate.description") }</p>
-					<span class="stack">{ pCtx.T("projects.taskTemplate.stack") }</span>
-					<a href="https://codeberg.org/ShawnGB/task-template" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewOnCodeberg") }</a>
-				</div>
-			</div>
-		</div>
-		<div class="grid-section projects-background">
-			<h2>{ pCtx.T("projects.section04.title") }</h2>
-			<div class="background-inline">
-				<span><strong>{ pCtx.T("projects.cultural.kultschaette.name") }</strong> — { pCtx.T("projects.cultural.kultschaette.p1") }</span>
-				<span><strong>{ pCtx.T("projects.cultural.evolveFestivalSupport.name") }</strong> — { pCtx.T("projects.cultural.evolveFestivalSupport.p1") }</span>
-				<span><strong>Film</strong> — { pCtx.T("projects.film.description") } <a href="https://www.crew-united.com/de/Shawn-Gordon-Becker_283693.html" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.film.linkCrewUnitedText") }</a></span>
 			</div>
 		</div>
 		@layouts.CTAFooter(pCtx, "projects.cta.orGetInTouch", "projects.cta.contactLinkText", "/contact")

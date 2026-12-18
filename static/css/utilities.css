@@ -102,6 +102,11 @@
   margin: 0;
 }
 
+.values-list .cta-link {
+  display: inline-block;
+  margin-top: var(--space-xs);
+}
+
 /* Checkmarked list - from about.css .looking-for-item ul (lines 357-378) */
 /* Stack line: the tech used on a project, as one mono line */
 .stack {

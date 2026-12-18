@@ -54,51 +54,28 @@
   border-top: 1px solid var(--border-subtle);
 }
 
-.projects-explorations > h2 {
+/* A section of project cards: heading, optional lead, a grid of cards */
+.project-group > h2 {
   margin-bottom: var(--space-sm);
 }
 
-.projects-explorations > .lead {
+.project-group > .lead {
   margin-bottom: var(--space-xl);
   max-width: 55ch;
 }
 
-.explorations-grid {
+.project-cards {
   margin-top: var(--space-lg);
+  row-gap: var(--space-2xl);
 }
 
-.explorations-grid .stack {
+.project-cards h3 {
+  margin: var(--space-xs) 0 var(--space-sm);
+}
+
+.project-cards .stack {
   display: block;
   margin-bottom: var(--space-sm);
-}
-
-.projects-background {
-  border-top: 1px solid var(--border-subtle);
-  padding-top: var(--space-xl);
-}
-
-.projects-background > h2 {
-  margin-bottom: var(--space-lg);
-}
-
-.background-inline {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-  max-width: 65ch;
-}
-
-.background-inline span {
-  display: block;
-  font-size: var(--text-body-sm);
-  line-height: 1.7;
-  color: var(--text-secondary);
-  padding: var(--space-xs) 0 var(--space-xs) var(--space-lg);
-  border-left: 1px solid var(--border-medium);
-}
-
-.background-inline strong {
-  color: var(--text-primary);
 }
 
 @media (max-width: 900px) {
