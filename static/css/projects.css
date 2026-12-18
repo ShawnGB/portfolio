@@ -48,12 +48,6 @@
   flex-wrap: wrap;
 }
 
-.featured-meta .stack {
-  font-family: var(--font-mono);
-  font-size: var(--text-sm);
-  color: var(--text-secondary);
-}
-
 .other-work-grid {
   margin-top: var(--space-md);
   padding-top: var(--space-lg);
@@ -75,9 +69,6 @@
 
 .explorations-grid .stack {
   display: block;
-  font-family: var(--font-mono);
-  font-size: var(--text-sm);
-  color: var(--text-secondary);
   margin-bottom: var(--space-sm);
 }
 

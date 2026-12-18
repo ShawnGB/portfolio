@@ -81,6 +81,7 @@
   "projects.labels.photographyPortfolio": "Fotografie-Portfolio",
   "projects.labels.wordpressPortfolio": "WordPress",
   "projects.labels.artistPortfolio": "WordPress",
+  "projects.labels.firstWebsite": "Erste Website · 2006",
   "projects.labels.festivalWebsite": "Festival-Website",
   "projects.labels.reactSpa": "React SPA",
   "projects.labels.educationalPlatform": "Bildungsplattform",
@@ -88,6 +89,7 @@
 
   "projects.links.viewOnGithub": "Auf GitHub ansehen",
   "projects.links.viewOnCodeberg": "Auf Codeberg ansehen",
+  "projects.links.viewArchived": "Archivierte Version ansehen",
   "projects.links.visitSite": "Website besuchen",
 
   "projects.cta.orGetInTouch": "oder",
@@ -104,13 +106,18 @@
   "projects.websitesBuilt.arinashanzev.name": "arinashanzev.com",
   "projects.websitesBuilt.arinashanzev.description": "WordPress-Portfolio für eine Therapeutin und Energiearbeiterin. Eigenes Theme, Layout passend zu ihrer Praxis.",
   "projects.websitesBuilt.berndwolf.name": "berndwolf.net (freiberufliche Unterstützung)",
+  "projects.websitesBuilt.berndwolf.imageAlt": "Startseite von berndwolf.net mit einem Raster aus Gemälden",
   "projects.websitesBuilt.berndwolf.description": "WordPress-Anpassung für ein Künstlerportfolio. Funktionalität erweitert, bestehendes Theme beibehalten.",
-  "projects.websitesBuilt.evolveFestivalWebsite.name": "evolve-festival.com",
-  "projects.websitesBuilt.evolveFestivalWebsite.description": "Festival-Website neu gebaut, ursprünglich auf Wix (diese Version ist nicht mehr online). Klarere Struktur, integrierter Ticketverkauf.",
+  "projects.websitesBuilt.vegetarischDeluxe.name": "Vegetarisch Deluxe",
+  "projects.websitesBuilt.vegetarischDeluxe.imageAlt": "Website der Band Vegetarisch Deluxe: Grafik-Navigation über einem Livefoto der Band",
+  "projects.websitesBuilt.vegetarischDeluxe.description": "Meine erste Website, Jahre bevor ich in die Tech-Branche kam: die Seite meiner Band, gestaltet und gebaut in Dreamweaver, von den zerschnittenen Grafiken bis zur Rollover-Navigation.",
+  "projects.websitesBuilt.evolveFestivalWebsite.name": "evolve festival",
+  "projects.websitesBuilt.evolveFestivalWebsite.imageAlt": "Startseite des evolve festivals auf Wix, Mai 2025",
+  "projects.websitesBuilt.evolveFestivalWebsite.description": "Layout und UI für die Festival-Website auf Wix.",
   "projects.websitesBuilt.oldPortfolio.name": "Alte Portfolio-Website (2022)",
   "projects.websitesBuilt.oldPortfolio.description": "React SPA mit Tailwind. Meine erste richtige Webpräsenz.",
 
-  "projects.websitesBuilt.evolveFestivalWebsite.githubLinkText": "Auf GitHub ansehen",
+  "projects.websitesBuilt.evolveFestivalWebsite.note": "Archivierte Aufnahme meiner letzten Version (Mai 2025). Die aktuelle Seite unter evolve-festival.com ist ein späterer Neubau, an dem ich nicht beteiligt war.",
 
   "projects.tadaa.label": "Bootcamp-Abschlussprojekt",
   "projects.tadaa.name": "Tadaa",

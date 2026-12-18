@@ -103,6 +103,13 @@
 }
 
 /* Checkmarked list - from about.css .looking-for-item ul (lines 357-378) */
+/* Stack line: the tech used on a project, as one mono line */
+.stack {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
 .checkmark-list {
   list-style: none;
   padding: 0;

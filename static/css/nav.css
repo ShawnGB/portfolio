@@ -49,11 +49,11 @@ nav {
   margin: 0;
   letter-spacing: var(--tracking-normal);
   color: var(--ink-warm);
-  transition: opacity 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 #logo-link:hover .logo-mark {
-  opacity: 0.65;
+  color: var(--text-tertiary);
 }
 
 nav ul {

@@ -56,24 +56,34 @@ templ Projects(pCtx i18n.PageContext) {
 			</div>
 			<h3>{ pCtx.T("projects.section02.otherWork") }</h3>
 			<div class="grid-row other-work-grid">
-				<div class="grid-col-4">
+				<div class="grid-col-6">
 					<img src="/static/images/projects/arina-shanzev-preview.webp" alt={ pCtx.T("projects.websitesBuilt.arinashanzev.name") } class="screenshot"/>
 					<p class="label-mono">{ pCtx.T("projects.labels.wordpressPortfolio") }</p>
 					<h4>{ pCtx.T("projects.websitesBuilt.arinashanzev.name") }</h4>
 					<p>{ pCtx.T("projects.websitesBuilt.arinashanzev.description") }</p>
 					<a href="https://arinashanzev.com/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.visitSite") }</a>
 				</div>
-				<div class="grid-col-4">
+				<div class="grid-col-6">
+					<img src="/static/images/projects/berndwolf-net-preview.webp" alt={ pCtx.T("projects.websitesBuilt.berndwolf.imageAlt") } class="screenshot"/>
 					<p class="label-mono">{ pCtx.T("projects.labels.artistPortfolio") }</p>
 					<h4>{ pCtx.T("projects.websitesBuilt.berndwolf.name") }</h4>
 					<p>{ pCtx.T("projects.websitesBuilt.berndwolf.description") }</p>
 					<a href="https://berndwolf.net/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.visitSite") }</a>
 				</div>
-				<div class="grid-col-4">
+				<div class="grid-col-6">
+					<img src="/static/images/projects/evolve-festival-wix-preview.webp" alt={ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.imageAlt") } class="screenshot"/>
 					<p class="label-mono">{ pCtx.T("projects.labels.festivalWebsite") }</p>
 					<h4>{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.name") }</h4>
 					<p>{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.description") }</p>
-					<a href="https://github.com/ShawnGB/evolve-hub-landing" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.githubLinkText") }</a>
+					<p><small>{ pCtx.T("projects.websitesBuilt.evolveFestivalWebsite.note") }</small></p>
+					<a href="https://web.archive.org/web/20250514015120/https://www.evolve-festival.com/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewArchived") }</a>
+				</div>
+				<div class="grid-col-6">
+					<img src="/static/images/projects/vegetarisch-deluxe-preview.webp" alt={ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.imageAlt") } class="screenshot"/>
+					<p class="label-mono">{ pCtx.T("projects.labels.firstWebsite") }</p>
+					<h4>{ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.name") }</h4>
+					<p>{ pCtx.T("projects.websitesBuilt.vegetarischDeluxe.description") }</p>
+					<a href="https://web.archive.org/web/2007/http://www.vegetarisch-deluxe.de/" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.links.viewArchived") }</a>
 				</div>
 			</div>
 		</div>
