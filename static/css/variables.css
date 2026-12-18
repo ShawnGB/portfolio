@@ -121,7 +121,6 @@
 
   /* Interaction elevation */
   --shadow-lift: 0 2px 8px rgba(43, 43, 43, 0.1); /* button hover */
-  --shadow-raised: 0 4px 12px rgba(43, 43, 43, 0.08); /* card hover */
   --shadow-menu: 0 8px 16px rgba(28, 28, 28, 0.06); /* mobile nav dropdown */
   --shadow-overlay: 0 8px 24px rgba(43, 43, 43, 0.08); /* consent banner */
 

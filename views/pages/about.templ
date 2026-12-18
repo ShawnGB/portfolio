@@ -156,20 +156,6 @@ templ About(pCtx i18n.PageContext) {
 						<p>{ pCtx.T("about.outsideScreen.p1") }</p>
 						<p><a href={ pCtx.CurrentLangLink("/arts") }>{ pCtx.T("about.outsideScreen.artsLink") }</a></p>
 					</div>
-					<div class="interests-grid-inline">
-						<article>
-							@components.Icon("music", "18", "")
-							<span>{ pCtx.T("about.interests.music") }</span>
-						</article>
-						<article>
-							@components.Icon("map", "18", "")
-							<span>{ pCtx.T("about.interests.cycling") }</span>
-						</article>
-						<article>
-							@components.Icon("palette", "18", "")
-							<span>{ pCtx.T("about.interests.photography") }</span>
-						</article>
-					</div>
 				</div>
 			</div>
 		</div>

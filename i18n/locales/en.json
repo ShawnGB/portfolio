@@ -44,9 +44,6 @@
   "about.drivesMe.item4.text": "In the workshop, a wrong cut costs a board. I bring the same habit of checking before committing to code.",
 
   "about.outsideScreen.title": "Beyond the Screen",
-  "about.interests.music": "Music",
-  "about.interests.cycling": "Cycling",
-  "about.interests.photography": "Photography",
   "about.outsideScreen.p1": "Outside of work I make music, ride long distances by bike and spend a lot of time in the workshop. Photography came recently, slowly and intuitively.",
   "about.outsideScreen.artsLink": "Photography and music →",
 
@@ -54,7 +51,7 @@
   "about.lookingFor.environment.title": "Ideal Environment",
   "about.lookingFor.thrive.title": "I Thrive On",
   "about.lookingFor.role.title": "Role & Availability",
-  "about.lookingFor.p1": "I'm looking for a team that builds its own product and reviews each other's code. I work best where people value:",
+  "about.lookingFor.p1": "I'm looking for a team that builds its own product and reviews each other's code.",
   "about.lookingFor.item1": "Clean architecture and maintainable codebases",
   "about.lookingFor.item2": "Cross-functional collaboration between engineering, product, and design",
   "about.lookingFor.item3": "Continuous learning and knowledge sharing",
@@ -103,7 +100,7 @@
   "projects.currentProject.imageAlt": "Portfolio website preview",
   "projects.currentProject.stack.value": "Go · Templ · HTMX",
 
-  "projects.websitesBuilt.jessebecker.name": "jessebecker.de",
+  "projects.websitesBuilt.jessebecker.name": "jessebecker.com",
   "projects.websitesBuilt.jessebecker.description": "Minimal artist portfolio in plain HTML, CSS, and JavaScript. Fast, clear, easy to maintain.",
   "projects.websitesBuilt.jessebecker.imageAlt": "Jesse Becker Photography portfolio preview",
   "projects.websitesBuilt.arinashanzev.name": "arinashanzev.com",

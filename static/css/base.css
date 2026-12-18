@@ -232,24 +232,6 @@ img {
   height: auto;
 }
 
-.interests-grid-inline article {
-  display: flex;
-  align-items: center;
-  gap: var(--space-sm);
-  padding: var(--space-sm) var(--space-md);
-  background: var(--paper-warm);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
-}
-
-.interests-grid-inline article:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-raised);
-}
-
 .button,
 a.button,
 .button--solid,

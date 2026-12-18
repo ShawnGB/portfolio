@@ -44,9 +44,6 @@
   "about.drivesMe.item4.text": "In der Werkstatt kostet ein falscher Schnitt ein Brett. Die Gewohnheit, vorher zu prüfen, nehme ich mit in den Code.",
 
   "about.outsideScreen.title": "Abseits vom Bildschirm",
-  "about.interests.music": "Musik",
-  "about.interests.cycling": "Radfahren",
-  "about.interests.photography": "Fotografie",
   "about.outsideScreen.p1": "Abseits der Arbeit mache ich Musik, fahre lange Strecken mit dem Rad und verbringe viel Zeit in der Werkstatt. Die Fotografie kam erst vor Kurzem dazu, langsam und intuitiv.",
   "about.outsideScreen.artsLink": "Fotografie und Musik →",
 
@@ -54,7 +51,7 @@
   "about.lookingFor.environment.title": "Ideale Umgebung",
   "about.lookingFor.thrive.title": "Ich blühe auf bei",
   "about.lookingFor.role.title": "Rolle & Verfügbarkeit",
-  "about.lookingFor.p1": "Ich suche ein Team, das ein eigenes Produkt baut und sich gegenseitig Code reviewt. Am besten arbeite ich dort, wo Folgendes zählt:",
+  "about.lookingFor.p1": "Ich suche ein Team, das ein eigenes Produkt baut und sich gegenseitig Code reviewt.",
   "about.lookingFor.item1": "Saubere Architektur und wartbare Codebasen",
   "about.lookingFor.item2": "Funktionsübergreifende Zusammenarbeit zwischen Engineering, Produkt und Design",
   "about.lookingFor.item3": "Kontinuierliches Lernen und Wissensaustausch",
@@ -102,7 +99,7 @@
   "projects.currentProject.imageAlt": "Vorschau der Portfolio-Website",
   "projects.currentProject.stack.value": "Go · Templ · HTMX",
 
-  "projects.websitesBuilt.jessebecker.name": "jessebecker.de",
+  "projects.websitesBuilt.jessebecker.name": "jessebecker.com",
   "projects.websitesBuilt.jessebecker.description": "Minimales Künstlerportfolio in reinem HTML, CSS und JavaScript. Schnell, klar, einfach zu warten.",
   "projects.websitesBuilt.jessebecker.imageAlt": "Vorschau des Fotografie-Portfolios von Jesse Becker",
   "projects.websitesBuilt.arinashanzev.name": "arinashanzev.com",

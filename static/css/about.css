@@ -59,13 +59,6 @@
   margin-bottom: var(--space-md);
 }
 
-.interests-grid-inline {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-  margin-top: var(--space-md);
-}
-
 @media (max-width: 900px) {
   .looking-for-section {
     margin-left: calc(-1 * var(--grid-outer-padding-mobile));
