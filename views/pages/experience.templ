@@ -46,15 +46,13 @@ templ Experience(pCtx i18n.PageContext) {
 					</div>
 				</div>
 				<div class="grid-row">
-					<div class="grid-col-3">
-						<figure class="vertical-image-strip-wrapper">
-							<img src="/static/images/experience/building-uskillity.webp" alt={ pCtx.T("experience.chapter2.image.alt") } loading="lazy" class="vertical-image-strip"/>
-							<span class="image-caption">{ pCtx.T("experience.chapter2.image.caption") }</span>
-						</figure>
-					</div>
-					<div class="grid-col-9">
+					<div class="grid-col-12">
 						<p>@pCtx.TRich("experience.chapter2.p1")
 </p>
+						<figure class="full-width-image">
+							<img src="/static/images/experience/building-uskillity.webp" alt={ pCtx.T("experience.chapter2.image.alt") } loading="lazy"/>
+							<span class="image-caption">{ pCtx.T("experience.chapter2.image.caption") }</span>
+						</figure>
 						<p>@pCtx.TRich("experience.chapter2.p2")
 </p>
 						<p>@pCtx.TRich("experience.chapter2.p3")

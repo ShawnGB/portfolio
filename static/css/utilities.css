@@ -65,25 +65,11 @@
    COMPOSED PATTERNS
    ======================================== */
 
-/* Icon + heading pattern */
-.icon-header {
-  display: flex;
-  align-items: center;
-  gap: var(--space-sm);
+/* Heading with hairline underneath */
+.rule-heading {
   padding-bottom: var(--space-sm);
   border-bottom: 1px solid var(--border-subtle);
-  margin-bottom: var(--space-md);
-}
-
-.icon-header .icon {
-  flex-shrink: 0;
-  width: 18px;
-  height: 18px;
-  opacity: 0.7;
-}
-
-.icon-header h3 {
-  margin: 0;
+  margin: 0 0 var(--space-md);
 }
 
 /* Mono label - uppercase metadata */
@@ -102,7 +88,7 @@
    LIST PATTERNS
    ======================================== */
 
-/* Icon list - from about.css .values-list (lines 139-173) */
+/* Titled list - short heading + text per item */
 .values-list {
   list-style: none;
   padding: 0;
@@ -110,28 +96,17 @@
 }
 
 .values-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-md);
   margin-bottom: var(--space-lg);
 }
 
-.values-list .icon {
-  flex-shrink: 0;
-  width: 18px;
-  height: 18px;
-  margin-top: 0.25rem;
-  opacity: 0.7;
-}
-
-.values-list .value-content h3 {
+.values-list h3 {
   font-size: var(--text-md);
   font-weight: var(--weight-semibold);
   margin: 0 0 0.25rem 0;
   color: var(--text-primary);
 }
 
-.values-list .value-content p {
+.values-list p {
   font-size: var(--text-body-sm);
   line-height: 1.7;
   color: var(--text-secondary);

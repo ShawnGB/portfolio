@@ -15,32 +15,20 @@ templ About(pCtx i18n.PageContext) {
 					<div class="body-text">
 						<ul class="values-list">
 							<li>
-								@components.Icon("compass", "20", "")
-								<div class="value-content">
-									<h3>{ pCtx.T("about.drivesMe.item1.title") }</h3>
-									<p>{ pCtx.T("about.drivesMe.item1.text") }</p>
-								</div>
+								<h3>{ pCtx.T("about.drivesMe.item1.title") }</h3>
+								<p>{ pCtx.T("about.drivesMe.item1.text") }</p>
 							</li>
 							<li>
-								@components.Icon("heart", "20", "")
-								<div class="value-content">
-									<h3>{ pCtx.T("about.drivesMe.item2.title") }</h3>
-									<p>{ pCtx.T("about.drivesMe.item2.text") }</p>
-								</div>
+								<h3>{ pCtx.T("about.drivesMe.item2.title") }</h3>
+								<p>{ pCtx.T("about.drivesMe.item2.text") }</p>
 							</li>
 							<li>
-								@components.Icon("book-open", "20", "")
-								<div class="value-content">
-									<h3>{ pCtx.T("about.drivesMe.item3.title") }</h3>
-									<p>{ pCtx.T("about.drivesMe.item3.text") }</p>
-								</div>
+								<h3>{ pCtx.T("about.drivesMe.item3.title") }</h3>
+								<p>{ pCtx.T("about.drivesMe.item3.text") }</p>
 							</li>
 							<li>
-								@components.Icon("palette", "20", "")
-								<div class="value-content">
-									<h3>{ pCtx.T("about.drivesMe.item4.title") }</h3>
-									<p>{ pCtx.T("about.drivesMe.item4.text") }</p>
-								</div>
+								<h3>{ pCtx.T("about.drivesMe.item4.title") }</h3>
+								<p>{ pCtx.T("about.drivesMe.item4.text") }</p>
 							</li>
 						</ul>
 					</div>
@@ -193,19 +181,13 @@ templ About(pCtx i18n.PageContext) {
 			</div>
 			<div class="grid-row">
 				<div class="grid-col-4">
-					<div class="icon-header">
-						@components.Icon("briefcase", "20", "")
-						<h3>{ pCtx.T("about.lookingFor.environment.title") }</h3>
-					</div>
+					<h3 class="rule-heading">{ pCtx.T("about.lookingFor.environment.title") }</h3>
 					<div class="body-text">
 						<p>{ pCtx.T("about.lookingFor.p1") }</p>
 					</div>
 				</div>
 				<div class="grid-col-4">
-					<div class="icon-header">
-						@components.Icon("zap", "20", "")
-						<h3>{ pCtx.T("about.lookingFor.thrive.title") }</h3>
-					</div>
+					<h3 class="rule-heading">{ pCtx.T("about.lookingFor.thrive.title") }</h3>
 					<ul class="checkmark-list">
 						<li>{ pCtx.T("about.lookingFor.item1") }</li>
 						<li>{ pCtx.T("about.lookingFor.item2") }</li>
@@ -214,10 +196,7 @@ templ About(pCtx i18n.PageContext) {
 					</ul>
 				</div>
 				<div class="grid-col-4">
-					<div class="icon-header">
-						@components.Icon("calendar", "20", "")
-						<h3>{ pCtx.T("about.lookingFor.role.title") }</h3>
-					</div>
+					<h3 class="rule-heading">{ pCtx.T("about.lookingFor.role.title") }</h3>
 					<div class="body-text">
 						<p>{ pCtx.T("about.lookingFor.p2") }</p>
 						<p><em>{ pCtx.T("about.lookingFor.availability") }</em></p>

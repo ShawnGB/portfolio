@@ -53,7 +53,6 @@
      ================================= */
 
   /* Opacity Tokens */
-  --opacity-editorial-number: 0.04; /* large background section numerals */
   --opacity-image-filter: 0.9;
 
   /* Filter Presets */
@@ -71,9 +70,6 @@
   --paper-warm-translucent: rgba(248, 246, 242, 0.95); /* sticky nav, image overlays */
   --highlight-faint: rgba(255, 255, 255, 0.02); /* radial depth gradients */
   --highlight-none: rgba(255, 255, 255, 0);
-
-  /* Section numerals ("01", "02") */
-  --section-number-size: 10.2rem;
 
   /* =================================
      TYPOGRAPHY SCALE
