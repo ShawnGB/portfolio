@@ -68,29 +68,10 @@
   gap: var(--space-2xl);
 }
 
-.grid--hero {
-  display: grid;
-  grid-template-columns: 5fr 7fr;
-  gap: var(--space-2xl);
-  align-items: center;
-}
-
-.grid--thirds {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-xl);
-}
-
 .grid--halves {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--space-xl);
-}
-
-.grid--feature {
-  display: grid;
-  grid-template-columns: 7fr 5fr;
-  gap: var(--space-2xl);
 }
 
 /* =================================
@@ -135,10 +116,7 @@
   }
 
   .grid--intro,
-  .grid--hero,
-  .grid--thirds,
-  .grid--halves,
-  .grid--feature {
+  .grid--halves {
     grid-template-columns: 1fr;
     gap: var(--space-xl);
   }

@@ -40,17 +40,6 @@
   font-weight: var(--weight-medium);
 }
 
-/* Vertical rule - optional left accent */
-.vertical-rule {
-  position: absolute;
-  left: 0;
-  top: 0.25rem;
-  width: 1px;
-  height: 90%;
-  background-color: var(--border-subtle);
-  opacity: 0.8;
-}
-
 /* Image caption - small metadata text */
 .image-caption {
   display: block;

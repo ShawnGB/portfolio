@@ -2,12 +2,6 @@
   max-width: 55ch;
 }
 
-.quote-image-beyond-module {
-  align-items: flex-start;
-  padding: 112px 0;
-  background: var(--paper-mid);
-}
-
 .image-wrapper-hero {
   position: relative;
   height: 680px;
@@ -69,10 +63,6 @@
 
   .image-wrapper-hero {
     height: 400px;
-  }
-
-  .quote-image-beyond-module {
-    padding: var(--space-3xl) 0;
   }
 
 }

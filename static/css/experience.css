@@ -36,7 +36,7 @@
   height: 1px;
   background: var(--ink-warm);
   opacity: 0.3;
-  margin-right: 0.75rem;
+  margin-right: var(--space-sm);
   vertical-align: middle;
 }
 

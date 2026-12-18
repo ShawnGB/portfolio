@@ -5,7 +5,7 @@
   grid-template-columns: 45% 55%;
   align-items: center;
   padding: 5rem 3rem 4rem;
-  margin: 0 -2rem calc(var(--space-5xl) + 4rem);
+  margin: 0 calc(-1 * var(--space-xl)) calc(var(--space-5xl) + var(--space-3xl));
   background: linear-gradient(
     to bottom,
     var(--paper-mid) 0%,
@@ -22,8 +22,8 @@
   min-height: 400px;
   position: relative;
   overflow: hidden;
-  margin-top: -4rem;
-  margin-bottom: -4rem;
+  margin-top: calc(-1 * var(--space-3xl));
+  margin-bottom: calc(-1 * var(--space-3xl));
   box-shadow: inset 2px 0 0 var(--ink-tint-edge);
 }
 
@@ -39,7 +39,7 @@
 .hero-right-column {
   width: 100%;
   max-width: none;
-  padding: 0 0 0 4rem;
+  padding: 0 0 0 var(--space-3xl);
   display: flex;
   flex-direction: column;
   justify-content: center;

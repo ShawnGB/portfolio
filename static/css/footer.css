@@ -1,4 +1,10 @@
+/* Copyright left, legal links right; stacks on narrow screens */
 footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm) var(--space-lg);
   width: 100%;
   padding: var(--space-2xl) var(--space-xl);
   background: var(--paper-warm);
@@ -15,15 +21,6 @@ footer .copyright {
   margin: 0;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-}
-
-/* Copyright left, legal links right; stacks on narrow screens */
-footer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--space-sm) var(--space-lg);
 }
 
 .footer-legal {

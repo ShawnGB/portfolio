@@ -17,7 +17,7 @@
 
 .arts-anchor--contained {
   padding: 0 8vw;
-  margin-top: calc(-8rem + var(--space-md));
+  margin-top: calc(-1 * var(--space-5xl) + var(--space-md));
 }
 
 .arts-anchor--contained img,
@@ -32,8 +32,8 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-md);
-  margin-top: 8rem;
-  margin-bottom: 8rem;
+  margin-top: var(--space-5xl);
+  margin-bottom: var(--space-5xl);
   box-sizing: border-box;
 }
 
@@ -49,8 +49,8 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--space-md);
-  margin-top: 8rem;
-  margin-bottom: 8rem;
+  margin-top: var(--space-5xl);
+  margin-bottom: var(--space-5xl);
   box-sizing: border-box;
 }
 
