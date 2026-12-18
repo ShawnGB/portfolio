@@ -59,12 +59,8 @@
   --filter-monochrome-editorial: saturate(0.82) contrast(0.92); /* pair with --opacity-image-filter */
 
   /* Ink tints - --ink-warm (#2b2b2b) at fixed alphas */
-  --ink-tint-faint: rgba(43, 43, 43, 0.025); /* CTA fill */
-  --ink-tint-subtle: rgba(43, 43, 43, 0.05); /* CTA fill on hover */
   --ink-tint-edge: rgba(43, 43, 43, 0.06); /* hairline edge shadows */
   --ink-rule: rgba(43, 43, 43, 0.15); /* editorial hairlines */
-  --ink-rule-medium: rgba(43, 43, 43, 0.25); /* CTA underline */
-  --ink-rule-strong: rgba(43, 43, 43, 0.5); /* CTA underline on hover */
 
   /* Paper overlays */
   --paper-warm-translucent: rgba(248, 246, 242, 0.95); /* sticky nav, image overlays */
@@ -87,18 +83,27 @@
   --weight-semibold: 600; /* Semi-bold - for strong emphasis */
   --weight-extrabold: 800; /* Extra bold - for main headings */
 
-  /* Type Scale */
-  --text-xs: 0.6875rem; /* 11px - Small/Meta */
-  --text-sm: 0.8rem; /* 12.8px - Captions */
-  --text-ui: 0.875rem; /* 14px - Buttons, small, UI labels */
-  --text-body-sm: 0.9375rem; /* 15px - Small body, nav links */
-  --text-md: 1rem; /* 16px - Large body */
-  --text-lg: 1.125rem; /* 18px - Lead paragraphs */
+  /* Type Scale - the only font sizes; elements pick them up in base.css */
+  --text-xs: 0.6875rem; /* 11px - mono labels, meta */
+  --text-sm: 0.8125rem; /* 13px - mono buttons, caps links, captions, stack lists */
+  --text-body-sm: 0.9375rem; /* 15px - small body, nav */
+  --text-body: clamp(1rem, 1.5vw, 1.125rem); /* 16-18px - body text */
+  --text-lg: clamp(1.125rem, 2vw, 1.375rem); /* 18-22px - lead, hero subtitle, h4 */
+  --text-xl: clamp(1.25rem, 2.5vw, 1.5rem); /* 20-24px - h3, pull quotes */
+  --text-2xl: clamp(1.5rem, 3.5vw, 2.25rem); /* 24-36px - h2, page titles */
+  --text-3xl: clamp(2rem, 3.75vw, 2.75rem); /* 32-44px - h1, home hero */
+
+  /* Letter spacing */
+  --tracking-tight: -0.02em; /* headings */
+  --tracking-normal: 0.01em; /* body text */
+  --tracking-wide: 0.05em; /* mono nav, captions, footer, form labels */
+  --tracking-caps: 0.1em; /* mono uppercase labels and buttons */
 
   /* =================================
      SPACING SCALE
      ================================= */
 
+  --space-2xs: 0.25rem; /* 4px */
   --space-xs: 0.5rem; /* 8px */
   --space-sm: 0.75rem; /* 12px */
   --space-md: 1rem; /* 16px */
@@ -120,12 +125,7 @@
   --shadow-lift: 0 2px 8px rgba(43, 43, 43, 0.1); /* button hover */
   --shadow-menu: 0 8px 16px rgba(28, 28, 28, 0.06); /* mobile nav dropdown */
   --shadow-overlay: 0 8px 24px rgba(43, 43, 43, 0.08); /* consent banner */
-
-  /* =================================
-     TRANSITIONS
-     ================================= */
-
-  --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-edge: inset 2px 0 0 var(--ink-tint-edge); /* hairline on the hero portrait */
 
   /* =================================
      BORDER RADIUS
@@ -140,6 +140,7 @@
   --nav-height: 3.5rem;
   --container-max: 800px; /* Tighter for reading */
   --container-nav: 1120px;
+  --container-wide: min(var(--container-nav), 100vw - 2 * var(--space-lg)); /* .wide: header width */
   --container-grid: 1280px;
   --grid-outer-padding: 64px;
   --grid-outer-padding-mobile: 24px;

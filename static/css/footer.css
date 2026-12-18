@@ -6,7 +6,8 @@ footer {
   align-items: center;
   gap: var(--space-sm) var(--space-lg);
   width: 100%;
-  padding: var(--space-2xl) var(--space-xl);
+  /* content lines up with the header: same max width, same edges */
+  padding: var(--space-2xl) max(var(--space-lg), (100% - var(--container-nav)) / 2);
   background: var(--paper-warm);
   border-top: 1px solid var(--border-subtle);
   text-align: center;
@@ -19,7 +20,7 @@ footer .copyright {
   font-weight: var(--weight-regular);
   color: var(--text-tertiary);
   margin: 0;
-  letter-spacing: 0.05em;
+  letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
 }
 
@@ -33,7 +34,7 @@ footer .copyright {
 .footer-legal button {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.05em;
+  letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
   color: var(--text-tertiary);
   text-decoration: none;
@@ -88,7 +89,7 @@ footer .copyright {
 .consent-button {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.05em;
+  letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
   padding: var(--space-xs) var(--space-md);
   background: var(--bg-base);

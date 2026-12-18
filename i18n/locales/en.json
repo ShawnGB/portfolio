@@ -1,4 +1,5 @@
 {
+  "cta.downloadCV": "Download CV (PDF)",
   "langCode": "en",
   "nav.about": "About me",
   "nav.experience": "Experience",
@@ -58,7 +59,6 @@
   "about.lookingFor.item4": "Products people actually use",
   "about.lookingFor.p2": "Ideal team size: 10–50 people. Ideal role: backend or platform-focused software engineer, with room to think about the product.",
   "about.lookingFor.availability": "Available now – the AWS programme runs alongside.",
-  "about.lookingFor.ctaDownload": "Download CV (PDF)",
 
   "about.connect.p1": "If any of this sounds like a fit, or you'd like to talk, I'd be glad to hear from you.",
   "about.connect.ctaText": "Reach Out via Contact Page",
@@ -90,7 +90,6 @@
   "projects.links.viewOnGithub": "View on GitHub",
   "projects.links.viewOnCodeberg": "View on Codeberg",
   "projects.links.visitSite": "Visit Site",
-  "projects.links.downloadCV": "Download CV",
 
   "projects.cta.orGetInTouch": "or",
   "projects.cta.contactLinkText": "get in touch",
@@ -199,7 +198,6 @@
   "experience.chapter3.lessons.5": "**YPTOKEY:** translating between business and engineering.",
   "experience.chapter3.lessons.6": "**Freiheit.software:** I love backend and systems work.",
 
-  "experience.cta.downloadCV": "Download Complete CV (PDF)",
   "experience.cta.viewProjects": "Explore Project Portfolio →",
   "experience.cta.or": "or",
 

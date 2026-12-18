@@ -2,7 +2,6 @@ package pages
 
 import "mymodules/gofolio/i18n"
 import "mymodules/gofolio/views/layouts"
-import "mymodules/gofolio/views/components"
 
 templ Projects(pCtx i18n.PageContext) {
 	@layouts.SubpageTemplate(pCtx, "projects.title", "projects.intro.p1", "projects.pageTitle", "projects.pageMetaDescription") {
@@ -18,7 +17,7 @@ templ Projects(pCtx i18n.PageContext) {
 				<p>{ pCtx.T("projects.uskillity.description") }</p>
 				<div class="featured-meta">
 					<span class="stack">{ pCtx.T("projects.uskillity.stack.value") }</span>
-					<a href="https://codeberg.org/ShawnGB/skillity-mono-bun" class="cta-tinted" target="_blank" rel="noopener noreferrer">
+					<a href="https://codeberg.org/ShawnGB/skillity-mono-bun" class="cta-link" target="_blank" rel="noopener noreferrer">
 						{ pCtx.T("projects.links.viewOnCodeberg") }
 					</a>
 				</div>
@@ -36,13 +35,13 @@ templ Projects(pCtx i18n.PageContext) {
 				<p>{ pCtx.T("projects.currentProject.description") }</p>
 				<div class="featured-meta">
 					<span class="stack">{ pCtx.T("projects.currentProject.stack.value") }</span>
-					<a href="https://codeberg.org/ShawnGB/go-folio" class="cta-tinted" target="_blank" rel="noopener noreferrer">
+					<a href="https://codeberg.org/ShawnGB/go-folio" class="cta-link" target="_blank" rel="noopener noreferrer">
 						{ pCtx.T("projects.links.viewOnCodeberg") }
 					</a>
 				</div>
 			</div>
 		</div>
-		<div class="grid-section projects-client">
+		<div class="grid-section panel">
 			<div class="grid-row">
 				<div class="grid-col-7">
 					<h2>{ pCtx.T("projects.section02.title") }</h2>
@@ -114,18 +113,6 @@ templ Projects(pCtx i18n.PageContext) {
 				<span><strong>Film</strong> — { pCtx.T("projects.film.description") } <a href="https://www.crew-united.com/de/Shawn-Gordon-Becker_283693.html" class="cta-link" target="_blank" rel="noopener noreferrer">{ pCtx.T("projects.film.linkCrewUnitedText") }</a></span>
 			</div>
 		</div>
-		<div class="grid-section">
-			<div class="grid-row cta-footer-grid">
-				<div class="cta-button-wrapper">
-					<a href="/static/ShawnGordonBecker-Lebenslauf-FullstackDeveloper-2026.pdf" class="button button--solid with-icon download" target="_blank" rel="noopener noreferrer">
-						@components.Icon("download", "24", "")
-						{ pCtx.T("projects.links.downloadCV") }
-					</a>
-				</div>
-				<div class="contact-sentence">
-					<p>{ pCtx.T("projects.cta.orGetInTouch") } <a class="cta-link" href={ pCtx.CurrentLangLink("/contact") }>{ pCtx.T("projects.cta.contactLinkText") }</a></p>
-				</div>
-			</div>
-		</div>
+		@layouts.CTAFooter(pCtx, "projects.cta.orGetInTouch", "projects.cta.contactLinkText", "/contact")
 	}
 }

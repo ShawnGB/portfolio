@@ -9,7 +9,7 @@ nav {
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-subtle);
   z-index: 100;
-  padding: 0.6rem 0;
+  padding: var(--space-xs) 0;
 }
 
 .nav-inner {
@@ -34,8 +34,8 @@ nav {
 
 #logo-link {
   text-decoration: none;
-  padding: 0.5rem 0.25rem;
-  padding-bottom: calc(0.5rem - 1px);
+  padding: var(--space-xs) var(--space-2xs);
+  padding-bottom: calc(var(--space-xs) - 1px);
   border-bottom: 1px solid transparent;
   display: inline-block;
 }
@@ -44,10 +44,10 @@ nav {
   display: block;
   line-height: 1.2;
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: var(--text-xl);
   font-weight: var(--weight-semibold);
   margin: 0;
-  letter-spacing: 0.01em;
+  letter-spacing: var(--tracking-normal);
   color: var(--ink-warm);
   transition: opacity 0.2s ease;
 }
@@ -74,27 +74,26 @@ nav ul li a {
   font-size: var(--text-body-sm);
   font-weight: var(--weight-regular);
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: var(--tracking-wide);
   text-decoration: none;
-  padding: 0.5rem 0.25rem;
-  padding-bottom: calc(0.5rem - 1px);
+  padding: var(--space-xs) var(--space-2xs);
+  padding-bottom: calc(var(--space-xs) - 1px);
   display: inline-block;
   position: relative;
   color: var(--text-secondary);
   background: transparent;
   border-bottom: 1px solid transparent;
   transition:
-    opacity 0.2s ease,
+    color 0.2s ease,
     border-bottom-color 0.2s ease;
 }
 
 nav ul li a:hover {
-  opacity: 0.65;
+  color: var(--text-primary);
 }
 
 nav ul li a.nav-link--active {
   border-bottom-color: var(--ink-warm);
-  opacity: 1;
 }
 
 .nav-utility-icons {
@@ -110,8 +109,8 @@ nav ul li a.nav-link--active {
   align-items: center;
   text-decoration: none;
   border-bottom: 1px solid transparent;
-  padding: 0.5rem 0.25rem;
-  padding-bottom: calc(0.5rem - 1px);
+  padding: var(--space-xs) var(--space-2xs);
+  padding-bottom: calc(var(--space-xs) - 1px);
 }
 
 .nav-utility-icons a:hover {
@@ -137,24 +136,23 @@ nav ul li a.nav-link--active {
   text-transform: uppercase;
   text-decoration: none;
   color: var(--text-secondary);
-  padding: 0.5rem 0.25rem;
-  padding-bottom: calc(0.5rem - 1px);
-  letter-spacing: 0.04em;
+  padding: var(--space-xs) var(--space-2xs);
+  padding-bottom: calc(var(--space-xs) - 1px);
+  letter-spacing: var(--tracking-wide);
   border-bottom: 1px solid transparent;
   display: inline-block;
   transition:
-    opacity 0.2s ease,
+    color 0.2s ease,
     border-bottom-color 0.2s ease;
 }
 
 .lang-link:hover {
-  opacity: 0.65;
+  color: var(--text-primary);
 }
 
 .lang-separator {
-  color: var(--text-tertiary);
-  opacity: 0.6;
-  padding: 0.5rem 0.25rem;
+  color: var(--border-strong);
+  padding: var(--space-xs) var(--space-2xs);
 }
 
 .burger-toggle-checkbox {
@@ -178,7 +176,7 @@ nav ul li a.nav-link--active {
   width: 2rem;
   height: 0.25rem;
   background-color: var(--ink-warm);
-  border-radius: 2px;
+  border-radius: var(--radius-sm);
   transition:
     transform 0.3s ease-in-out,
     opacity 0.3s ease-in-out;
@@ -246,7 +244,6 @@ nav ul li a.nav-link--active {
   }
 
   nav ul li a:hover {
-    opacity: 1;
     background: var(--paper-mid);
   }
 

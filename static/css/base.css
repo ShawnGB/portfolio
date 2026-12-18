@@ -16,10 +16,10 @@ body {
   background-color: var(--paper-warm);
   color: var(--ink-warm);
   font-family: var(--font-body);
-  font-size: var(--text-md);
+  font-size: var(--text-body);
   line-height: 1.7;
   font-weight: var(--weight-regular);
-  letter-spacing: 0.01em;
+  letter-spacing: var(--tracking-normal);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -54,7 +54,7 @@ body::before {
    use tokens from variables.css.
    ================================= */
 
-/* LINKS: Monochrome with opacity transitions */
+/* LINKS: monochrome; hover shifts to the tertiary text colour */
 a {
   all: unset;
   cursor: pointer;
@@ -62,11 +62,14 @@ a {
   text-decoration: none;
   border-bottom: 1px solid var(--ink-warm);
   padding-bottom: 2px;
-  transition: opacity 0.2s ease;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 a:hover {
-  opacity: 0.65;
+  color: var(--text-tertiary);
+  border-bottom-color: var(--text-tertiary);
 }
 
 a:visited {
@@ -76,7 +79,7 @@ a:visited {
 a:focus-visible {
   outline: 2px solid var(--ink-warm);
   outline-offset: 2px;
-  border-radius: 2px;
+  border-radius: var(--radius-sm);
 }
 
 h1,
@@ -90,35 +93,35 @@ h4 {
 }
 
 h1 {
-  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-size: var(--text-3xl);
   font-weight: var(--weight-extrabold);
   line-height: 1.1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
   margin: 0 0 var(--space-lg) 0;
   color: var(--ink-warm);
   text-transform: none;
 }
 
 h2 {
-  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-size: var(--text-2xl);
   font-weight: var(--weight-semibold);
   line-height: 1.2;
-  letter-spacing: -0.02em;
-  margin: 2.5rem 0 1rem 0;
+  letter-spacing: var(--tracking-tight);
+  margin: var(--space-2xl) 0 var(--space-md) 0;
   color: var(--ink-warm);
 }
 
 h3 {
-  font-size: clamp(1.125rem, 2.5vw, 1.5rem); /* above h4 and body text */
+  font-size: var(--text-xl);
   font-weight: var(--weight-semibold);
   line-height: 1.3;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking-tight);
   margin: var(--space-xl) 0 var(--space-sm) 0;
   color: var(--ink-soft);
 }
 
 h4 {
-  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-size: var(--text-lg);
   font-weight: var(--weight-semibold);
   line-height: 1.4;
   letter-spacing: 0;
@@ -127,16 +130,16 @@ h4 {
 }
 
 p {
-  margin: 0 0 1.75rem 0;
+  margin: 0 0 var(--space-lg) 0;
   max-width: 65ch;
   font-weight: var(--weight-regular);
   color: var(--text-secondary);
   line-height: 1.7;
-  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  font-size: var(--text-body);
 }
 
 p.lead {
-  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  font-size: var(--text-lg);
   font-weight: var(--weight-light);
   line-height: 1.65;
   color: var(--ink-soft);
@@ -146,9 +149,9 @@ p.lead {
 
 small {
   font-family: var(--font-mono);
-  font-size: var(--text-ui);
+  font-size: var(--text-sm);
   font-weight: var(--weight-regular);
-  letter-spacing: 0.02em;
+  letter-spacing: var(--tracking-normal);
   color: var(--text-tertiary);
 }
 
@@ -185,7 +188,7 @@ li {
 
 blockquote {
   font-family: var(--font-body);
-  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-size: var(--text-xl);
   font-weight: var(--weight-medium);
   font-style: italic;
   line-height: 1.5;
@@ -202,7 +205,7 @@ blockquote::before {
   position: absolute;
   top: 0;
   left: 0;
-  width: 4rem;
+  width: var(--space-3xl);
   height: 2px;
   background: var(--ink-warm);
   opacity: 0.2;
@@ -241,10 +244,10 @@ button {
   align-items: center;
   gap: var(--space-sm);
   font-family: var(--font-mono);
-  font-size: var(--text-ui);
+  font-size: var(--text-sm);
   font-weight: var(--weight-medium);
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--tracking-caps);
   color: var(--ink-warm);
   text-decoration: none;
   padding: var(--space-sm) var(--space-lg);
@@ -285,22 +288,25 @@ a.cta-link,
 button.cta-link {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: var(--text-ui);
+  font-size: var(--text-sm);
   font-weight: var(--weight-medium);
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--tracking-caps);
   color: var(--ink-warm);
   text-decoration: none;
   border-bottom: 1px solid var(--ink-warm);
   padding: 0 0 2px 0;
   background: transparent;
-  transition: opacity 0.2s ease;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
   cursor: pointer;
 }
 
 a.cta-link:hover,
 button.cta-link:hover {
-  opacity: 0.6;
+  color: var(--text-tertiary);
+  border-bottom-color: var(--text-tertiary);
 }
 
 hr {
@@ -351,11 +357,10 @@ hr {
 
 /* Page title of subpages: semantically the h1, visually the section-heading size */
 h1.page-title {
-  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-size: var(--text-2xl);
   font-weight: var(--weight-semibold);
   line-height: 1.2;
-  letter-spacing: -0.02em;
-  margin: 2.5rem 0 1rem 0;
+  margin: var(--space-2xl) 0 var(--space-md) 0;
 }
 
 /* Visible to screen readers and search engines only */

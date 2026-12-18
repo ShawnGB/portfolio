@@ -29,7 +29,7 @@
 
 .featured-overlay h2 {
   margin: 0;
-  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-size: var(--text-xl);
 }
 
 .featured-details {
@@ -52,14 +52,6 @@
   font-family: var(--font-mono);
   font-size: var(--text-sm);
   color: var(--text-secondary);
-}
-
-.projects-client {
-  background: var(--paper-mid);
-  margin-left: calc(-1 * var(--grid-outer-padding));
-  margin-right: calc(-1 * var(--grid-outer-padding));
-  padding-left: var(--grid-outer-padding);
-  padding-right: var(--grid-outer-padding);
 }
 
 .other-work-grid {
@@ -119,13 +111,6 @@
 }
 
 @media (max-width: 900px) {
-  .projects-client {
-    margin-left: calc(-1 * var(--grid-outer-padding-mobile));
-    margin-right: calc(-1 * var(--grid-outer-padding-mobile));
-    padding-left: var(--grid-outer-padding-mobile);
-    padding-right: var(--grid-outer-padding-mobile);
-  }
-
   .featured-overlay {
     position: relative;
     bottom: auto;

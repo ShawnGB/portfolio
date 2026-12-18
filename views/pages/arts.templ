@@ -17,13 +17,13 @@ var artsLayout = []struct {
 	n     int
 	class string
 }{
-	{3, "arts-grid full-bleed"},
-	{3, "arts-grid full-bleed"},
+	{3, "arts-grid wide"},
+	{3, "arts-grid wide"},
 	{1, "arts-anchor arts-anchor--slim full-bleed"},
-	{3, "arts-grid full-bleed"},
-	{3, "arts-grid full-bleed"},
-	{3, "arts-grid full-bleed"},
-	{2, "arts-grid--halves full-bleed"},
+	{3, "arts-grid wide"},
+	{3, "arts-grid wide"},
+	{3, "arts-grid wide"},
+	{2, "arts-grid arts-grid--halves wide"},
 }
 
 // buildArtsSections distributes images over artsLayout without ever
@@ -67,7 +67,7 @@ templ Arts(images []utils.Image, pCtx i18n.PageContext) {
 		for _, s := range buildArtsSections(images) {
 			@artsImageSection(s.Images, s.Class, pCtx)
 		}
-		<section class="arts-anchor arts-anchor--contained full-bleed">
+		<section class="arts-anchor arts-anchor--contained wide">
 			<video autoplay loop muted playsinline>
 				<source src="/static/images/arts/IMG_3991.webm" type="video/webm"/>
 				<source src="/static/images/arts/IMG_3991.mp4" type="video/mp4"/>

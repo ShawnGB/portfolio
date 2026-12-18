@@ -1,4 +1,5 @@
 {
+  "cta.downloadCV": "Lebenslauf herunterladen (PDF)",
   "langCode": "de",
   "nav.about": "Über mich",
   "nav.experience": "Erfahrung",
@@ -58,7 +59,6 @@
   "about.lookingFor.item4": "Produkte, die Menschen wirklich nutzen",
   "about.lookingFor.p2": "Ideale Teamgröße: 10–50 Personen. Ideale Rolle: Softwareentwickler mit Backend- oder Plattform-Fokus und Raum, über das Produkt mitzudenken.",
   "about.lookingFor.availability": "Ab sofort verfügbar – die AWS-Weiterbildung läuft parallel.",
-  "about.lookingFor.ctaDownload": "Lebenslauf herunterladen (PDF)",
 
   "about.connect.p1": "Wenn das hier passt oder du dich austauschen möchtest, freue ich mich über eine Nachricht.",
   "about.connect.ctaText": "Zur Kontaktseite",
@@ -89,7 +89,6 @@
   "projects.links.viewOnGithub": "Auf GitHub ansehen",
   "projects.links.viewOnCodeberg": "Auf Codeberg ansehen",
   "projects.links.visitSite": "Website besuchen",
-  "projects.links.downloadCV": "Lebenslauf herunterladen",
 
   "projects.cta.orGetInTouch": "oder",
   "projects.cta.contactLinkText": "Kontakt aufnehmen",
@@ -198,7 +197,6 @@
   "experience.chapter3.lessons.5": "**YPTOKEY:** zwischen Business und Technik übersetzen.",
   "experience.chapter3.lessons.6": "**Freiheit.software:** Ich liebe Backend- und Systemarbeit.",
 
-  "experience.cta.downloadCV": "Vollständigen Lebenslauf herunterladen (PDF)",
   "experience.cta.viewProjects": "Projekt-Portfolio erkunden →",
   "experience.cta.or": "oder",
 
